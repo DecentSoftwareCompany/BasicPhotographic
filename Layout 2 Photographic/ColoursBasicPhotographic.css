@@ -1,0 +1,102 @@
+/* Branding & Colors */
+:root {
+    --primary-green: #064e3b;
+    --chrome-silver: #cbd5e1;
+    --chrome-gradient: linear-gradient(145deg, #ffffff, #94a3b8, #e2e8f0);
+    --bg-white: #ffffff;
+    --text-main: #064e3b;
+}
+
+/* Base Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Inter', -apple-system, sans-serif; 
+    background: var(--bg-white); 
+    color: var(--text-main); 
+    -webkit-font-smoothing: antialiased;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 25px; }
+
+/* Header & Desktop Nav */
+header {
+    height: 90px;
+    background: var(--bg-white);
+    border-bottom: 2px solid var(--chrome-silver);
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+
+.logo { font-size: 1.1rem; letter-spacing: 2px; }
+
+.nav-tabs { display: flex; gap: 25px; }
+.nav-tabs a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent;
+}
+.nav-tabs a.active, .nav-tabs a:hover { border-bottom: 3px solid var(--primary-green); }
+
+/* Sandwich Bar: Fixed Spacing & Touch Area */
+.sandwich-bar { 
+    display: none; 
+    flex-direction: column; 
+    gap: 6px; 
+    cursor: pointer; 
+    padding: 10px;
+    margin-right: -10px; /* Aligns visually with the edge */
+}
+
+.sandwich-bar span { width: 30px; height: 3px; background: var(--primary-green); border-radius: 2px; }
+
+/* Modern Mobile Menu (Anti-90s) */
+.mobile-menu {
+    position: fixed; top: 0; right: -100%;
+    width: 100%; height: 100vh;
+    background: var(--primary-green);
+    z-index: 2000; 
+    transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+
+.mobile-menu.active { right: 0; }
+
+.mobile-menu a { 
+    color: white; 
+    text-decoration: none; 
+    font-size: 2.2rem; 
+    font-weight: 900; 
+    text-transform: uppercase; 
+    letter-spacing: 4px; 
+    margin: 15px 0;
+}
+
+.close-btn { position: absolute; top: 30px; right: 30px; color: white; font-size: 3.5rem; cursor: pointer; }
+
+/* Components */
+.hero-visual { height: 75vh; background: #111; color: white; display: flex; align-items: center; justify-content: center; text-align: center; }
+
+.btn-chrome { 
+    display: inline-block; padding: 18px 45px; background: var(--chrome-gradient); 
+    color: var(--primary-green); text-decoration: none; font-weight: 800; 
+    text-transform: uppercase; letter-spacing: 2px; border: 1px solid var(--chrome-silver); 
+}
+
+.trust-bar { background: var(--primary-green); color: white; padding: 25px 0; text-align: center; font-weight: 700; letter-spacing: 4px; }
+
+/* Responsive Trigger */
+@media (max-width: 850px) {
+    .nav-tabs { display: none; }
+    .sandwich-bar { display: flex; }
+}

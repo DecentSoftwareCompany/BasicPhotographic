@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Basic Photographic Prefab</title>
+    <link rel="stylesheet" href="ColoursBasicPhotographic.css">
+</head>
+<body>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-btn" onclick="toggleMenu()">×</div>
+        <a href="BasicPhotographic.html">Home</a>
+        <a href="AboutBasicPhotographic.html">About</a>
+        <a href="PortfolioBasicPhotographic.html">Portfolio</a>
+        <a href="ServicesBasicPhotographic.html">Services</a>
+        <a href="ContactBasicPhotographic.html">Contact</a>
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><strong>[CHROME_LOGO]</strong></div>
+                <div class="nav-tabs">
+                    <a href="BasicPhotographic.html">Home</a>
+                    <a href="AboutBasicPhotographic.html">About</a>
+                    <a href="PortfolioBasicPhotographic.html" class="active">Portfolio</a>
+                    <a href="ServicesBasicPhotographic.html">Services</a>
+                    <a href="ContactBasicPhotographic.html">Contact</a>
+                </div>
+                <div class="sandwich-bar" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 0;">
+        <h2 style="margin-bottom: 40px; text-transform: uppercase; letter-spacing: 2px;">Selected Works</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;">
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower5.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower6.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower7.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower8.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower9.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="aspect-ratio: 3/4; overflow: hidden;"><img src="flower10.jpg" style="width: 100%; height: 100%; object-fit: cover;"></div>
+        </div>
+        <section style="margin-top: 100px; padding: 80px 40px; background: var(--primary-green); color: white; text-align: center; border-radius: 2px;">
+            <h2 style="text-transform: uppercase; letter-spacing: 3px; margin-bottom: 20px;">Ready for your bespoke session?</h2>
+            <p style="font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto 40px;">
+                Secure your brand's visual future with our specialized photographic services.
+            </p>
+            <a href="ContactBasicPhotographic.html" class="btn-chrome" style="background: white; color: var(--primary-green);">Inquire Now</a>
+        </section>
+    </main>
+
+    <script src="ScriptBasicPhotographic.js"></script>
+</body>
+</html>

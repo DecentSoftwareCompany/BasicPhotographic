@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Basic Photographic</title>
+    <link rel="stylesheet" href="ColoursBasicPhotographic.css">
+</head>
+<body>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-btn" onclick="toggleMenu()">×</div>
+        <a href="BasicPhotographic.html">Home</a>
+        <a href="AboutBasicPhotographic.html">About</a>
+        <a href="PortfolioBasicPhotographic.html">Portfolio</a>
+        <a href="ServicesBasicPhotographic.html">Services</a>
+        <a href="ContactBasicPhotographic.html">Contact</a>
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><strong>[CHROME_LOGO]</strong></div>
+                <div class="nav-tabs">
+                    <a href="BasicPhotographic.html">Home</a>
+                    <a href="AboutBasicPhotographic.html">About</a>
+                    <a href="PortfolioBasicPhotographic.html">Portfolio</a>
+                    <a href="ServicesBasicPhotographic.html" class="active">Services</a>
+                    <a href="ContactBasicPhotographic.html">Contact</a>
+                </div>
+                <div class="sandwich-bar" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 100px 0;">
+        <h2 style="text-align: center; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 80px;">Bespoke Solutions</h2>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 120px; align-items: center;">
+            <div>
+                <h3 style="color: var(--primary-green); text-transform: uppercase;">01 / Branding Photography</h3>
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    High-end visual content tailored for website headers, social media, and digital campaigns. We provide the "Chassis" for your visual identity, ensuring every image serves a functional business purpose.
+                </p>
+            </div>
+            <img src="flower3.jpg" style="width: 100%; height: 400px; object-fit: cover;">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 120px; align-items: center;">
+            <img src="flower4.jpg" style="width: 100%; height: 400px; object-fit: cover;">
+            <div>
+                <h3 style="color: var(--primary-green); text-transform: uppercase;">02 / Botanical Curation</h3>
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    For clients needing specific organic textures. We source, arrange, and capture flora that represents the tone of your niche business—from high-end lounges to specialized software startups.
+                </p>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div>
+                <h3 style="color: var(--primary-green); text-transform: uppercase;">03 / Full Asset Kits</h3>
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    A complete overhaul of your visual library. We deliver a suite of images optimized for Nginx performance, pre-compressed and formatted for immediate deployment on the Basic Photographic chassis.
+                </p>
+            </div>
+            <img src="flower8.jpg" style="width: 100%; height: 400px; object-fit: cover;">
+        </div>
+    </main>
+
+    <script src="ScriptBasicPhotographic.js"></script>
+</body>
+</html>

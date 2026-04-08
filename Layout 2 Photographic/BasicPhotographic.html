@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Basic Photographic Prefab</title>
+    <link rel="stylesheet" href="ColoursBasicPhotographic.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .cta-link { 
+            text-decoration: none; 
+            color: var(--primary-green); 
+            font-weight: 800; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            display: inline-flex; 
+            align-items: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-btn" onclick="toggleMenu()">×</div>
+        <a href="#hero" onclick="toggleMenu()">Home</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#services" onclick="toggleMenu()">Services</a>
+        <a href="PortfolioBasicPhotographic.html">Portfolio</a>
+        <a href="ContactBasicPhotographic.html">Contact</a>
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><strong>[CHROME_LOGO]</strong></div>
+                <div class="nav-tabs">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="PortfolioBasicPhotographic.html">Portfolio</a>
+                    <a href="ContactBasicPhotographic.html">Contact</a>
+                </div>
+                <div class="sandwich-bar" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" style="position: relative; height: 90vh; background: #000; display: flex; align-items: center;">
+            <img src="flower1.jpg" style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.5;" alt="Hero">
+            <div class="container" style="position: relative; z-index: 5; color: white;">
+                <h1 style="font-size: clamp(3.5rem, 10vw, 6rem); line-height: 0.9; text-transform: uppercase;">Visual<br><span style="color: var(--chrome-silver);">Impact.</span></h1>
+                <p style="margin: 25px 0 40px; max-width: 500px; font-size: 1.2rem; opacity: 0.9;">High-fidelity botanical photography for premium lifestyle brands.</p>
+                <a href="#about" class="btn-chrome">Explore the Narrative</a>
+            </div>
+        </section>
+
+        <div class="trust-bar">ESTABLISHED 2026 • REGINA • MONCTON • DECENT SYSTEMS</div>
+
+            <section id="about" style="padding: 120px 0; background: #fff; border-bottom: 1px solid #eee;">
+            <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+                <div style="position: relative;">
+                    <img src="flower2.jpg" style="width: 100%; aspect-ratio: 4/5; object-fit: cover;" alt="About">
+                    <div style="position: absolute; bottom: -15px; right: -15px; width: 100%; height: 100%; border: 2px solid var(--chrome-silver); z-index: -1;"></div>
+                </div>
+                <div>
+                    <h2 style="text-transform: uppercase; letter-spacing: 4px; color: var(--primary-green);">The Narrative</h2>
+                    <p style="margin-top: 30px; font-size: 1.25rem; line-height: 1.8; color: #333;">
+                        Our philosophy is **Product-First**. By stripping away the noise, we capture the raw architectural beauty of nature. This is the Basic Photographic standard—clean, high-contrast, and undeniably premium.
+                    </p>
+                    
+                    <div style="margin-top: 35px;">
+                        <a href="AboutBasicPhotographic.html" class="btn-chrome">Explore Our Process</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" style="padding: 100px 0; background: var(--primary-green); color: white;">
+            <div class="container">
+                <h2 style="text-transform: uppercase; letter-spacing: 4px; margin-bottom: 60px; text-align: center;">Core Focus</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                    <div style="border-left: 1px solid var(--chrome-silver); padding-left: 20px;">
+                        <h3 style="letter-spacing: 2px;">01 / BRANDING</h3>
+                        <p style="margin-top: 15px; opacity: 0.8; line-height: 1.6;">Full visual identity systems designed to scale with your business goals.</p>
+                    </div>
+                    <div style="border-left: 1px solid var(--chrome-silver); padding-left: 20px;">
+                        <h3 style="letter-spacing: 2px;">02 / CURATION</h3>
+                        <p style="margin-top: 15px; opacity: 0.8; line-height: 1.6;">Seasonal botanical selection tailored to your specific brand palette.</p>
+                    </div>
+                    <div style="border-left: 1px solid var(--chrome-silver); padding-left: 20px;">
+                        <h3 style="letter-spacing: 2px;">03 / HOSTING</h3>
+                        <p style="margin-top: 15px; opacity: 0.8; line-height: 1.6;">Secure, high-speed Nginx hosting for niche visual galleries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 120px 0;">
+            <div class="container">
+                <h2 style="text-align: center; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 60px;">Selected Works</h2>
+                
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px;">
+                    <img src="flower3.jpg" style="width: 100%; height: 600px; object-fit: cover;" alt="Grid 1">
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <img src="flower4.jpg" style="width: 100%; height: 290px; object-fit: cover;" alt="Grid 2">
+                        <img src="flower5.jpg" style="width: 100%; height: 290px; object-fit: cover;" alt="Grid 3">
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 60px;">
+                    <a href="PortfolioBasicPhotographic.html" class="btn-chrome">View Full Portfolio</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 80px 0; background: #f4f4f4; border-top: 1px solid var(--chrome-silver);">
+        <div class="container" style="text-align: center;">
+            <p style="font-weight: 900; letter-spacing: 5px; color: var(--primary-green);">BASIC PHOTOGRAPHIC</p>
+            <p style="margin: 15px 0; opacity: 0.6; font-size: 0.9rem;">The Lean Chassis for Niche Business Development.</p>
+            <a href="ContactBasicPhotographic.html" class="cta-link" style="justify-content: center;">Contact Us Today →</a>
+        </div>
+    </footer>
+
+    <script src="ScriptBasicPhotographic.js"></script>
+</body>
+</html>
